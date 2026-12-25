@@ -16,12 +16,6 @@ This repository contains the software, documentation, and resources developed by
 * Apply engineering principles to real-world challenges
 * Work together to compete at the highest level possible
 
-## In This Repository
-* Driver Control
-* Notebook
-* Autonomous Programming
-* CAD & Engineering Design
-
 ## Team Philosophy
 
 We believe great robots are built through:
